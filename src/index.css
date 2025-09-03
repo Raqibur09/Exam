@@ -1,0 +1,30 @@
+@import "tailwindcss";
+
+
+
+.slick-dots{
+        position: absolute;
+        left: 10%;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 20px;
+        height: 20px;
+}
+
+.slick-dots li button{
+        border-radius: 50%;
+        background-color: #FB2E86;
+        width: 15px;
+        height: 15px;
+        color: transparent;
+        opacity: 0;
+}
+.slick-dots li.slick-active button{
+        opacity: 1;
+}
+.feature .slick-dots{
+        display: inline-block;        
+}
+.feature li{        
+        display: inline-block;
+}
